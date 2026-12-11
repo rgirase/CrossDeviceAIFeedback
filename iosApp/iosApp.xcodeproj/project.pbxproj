@@ -114,6 +114,9 @@
 			);
 			mainGroup = 9AD6AEBE1496293800977183;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				63AC8BAF30B8D257008E46EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1C8A8868B793EAA11825F533 /* Products */;
 			projectDirPath = "";
@@ -370,6 +373,17 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		63AC8BAF30B8D257008E46EC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
 	};
 	rootObject = DB93FEF0AAB632617220D807 /* Project object */;
 }
